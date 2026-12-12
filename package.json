@@ -14,7 +14,7 @@
   "bugs": {
     "url": "https://github.com/na1307/na1307.github.io/issues"
   },
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
